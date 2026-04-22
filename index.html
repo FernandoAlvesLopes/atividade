@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel de Avisos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Painel de Avisos Amador e Catharina</h1>
+
+    <input type="text" id="avisoInput" placeholder="Digite um aviso">
+    <br>
+
+    <button onclick="criarAviso()">Publicar</button>
+    <button onclick="limparAvisos()">Limpar avisos</button>
+
+    <p id="contador">Total de avisos: 0</p>
+
+    <ul id="listaAvisos"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
